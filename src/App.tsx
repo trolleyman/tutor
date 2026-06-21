@@ -44,6 +44,9 @@ function App() {
         </div>
       </section>
       <Section  {...sections.about}>
+         <Paragraph>
+          £25-£42ph | 11+ Examinations | GCSE and A Level Preparation | UCAS Personal Statement Support
+        </Paragraph>
         <Paragraph>
           Hi, my name is Elizabeth Campbell. I graduated from the University of Cambridge in 2017 with a degree in Human, Social and Political Sciences (HSPS) and have been a full-time private tutor for almost eight years, specialising in the arts and humanities. I mostly work remotely using video conferencing and smart whiteboards, though offer some in-person tuition in London.
         </Paragraph>
