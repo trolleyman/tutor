@@ -30,6 +30,20 @@ function App() {
             <p className="text-lg text-gray-700 max-w-lg leading-relaxed">
               Specialising in English, Social Sciences, and University Admissions
             </p>
+            <div className="mt-6 flex flex-wrap gap-2 justify-center lg:justify-start">
+              <span className="inline-flex items-center bg-white/70 backdrop-blur-sm text-blue-900 text-sm font-medium px-3.5 py-1.5 rounded-full ring-1 ring-blue-200/70 shadow-sm">
+                11+ Exams
+              </span>
+              <span className="inline-flex items-center bg-white/70 backdrop-blur-sm text-blue-900 text-sm font-medium px-3.5 py-1.5 rounded-full ring-1 ring-blue-200/70 shadow-sm">
+                GCSE &amp; A Level Preparation
+              </span>
+              <span className="inline-flex items-center bg-white/70 backdrop-blur-sm text-blue-900 text-sm font-medium px-3.5 py-1.5 rounded-full ring-1 ring-blue-200/70 shadow-sm">
+                UCAS Personal Statement Support
+              </span>
+              <span className="inline-flex items-center bg-gradient-to-r from-blue-600 to-indigo-600 text-white text-sm font-semibold px-3.5 py-1.5 rounded-full shadow-sm shadow-blue-500/25">
+                £25–£42ph
+              </span>
+            </div>
           </div>
           <div className="mt-10 lg:mt-0 relative group">
             {/* Animated gradient ring */}
@@ -44,9 +58,6 @@ function App() {
         </div>
       </section>
       <Section  {...sections.about}>
-         <Paragraph>
-          £25-£42ph | 11+ Examinations | GCSE and A Level Preparation | UCAS Personal Statement Support
-        </Paragraph>
         <Paragraph>
           Hi, my name is Elizabeth Campbell. I graduated from the University of Cambridge in 2017 with a degree in Human, Social and Political Sciences (HSPS) and have been a full-time private tutor for almost eight years, specialising in the arts and humanities. I mostly work remotely using video conferencing and smart whiteboards, though offer some in-person tuition in London.
         </Paragraph>
@@ -100,6 +111,35 @@ function App() {
           <SubjectSubHeading>EFL (TOEFL, IELTs, Conversational, Business)</SubjectSubHeading>
           <SubjectParagraph>
             Additionally, I have supported many international students in various, tailored, EFL-related areas. Some have needed specific qualification for their overseas studies, such as TOEFL and IELTS scores, in which I have become highly familiar with the grading systems and expectations. However, I have also supported adults with improving their English more broadly, particularly supporting first-generation immigrants and focusing on workplace-related issues.
+          </SubjectParagraph>
+        </CollapsibleSubject>
+
+        <CollapsibleSubject {...subjects.elevenPlus} showPreview>
+          <SubjectParagraph>
+            The 11+ is one of my most requested areas, particularly in the run-up to the autumn examination season. I have coached over 20 students to secure places at top competitive UK independent and grammar schools, supporting them from the very first session through to offer day. My approach balances genuine exam readiness with keeping younger students engaged and confident, rather than overwhelmed.
+          </SubjectParagraph>
+          <SubjectParagraph>
+            Every child is different, so I always begin with an informal assessment to identify strengths and gaps, then build a tailored plan around the specific schools and exam boards (CEM, GL Assessment, ISEB and individual school papers) a family is targeting. As ever, an initial consultation is free, so please do not hesitate to contact me <ContactLink>here</ContactLink>.
+          </SubjectParagraph>
+          <SubjectSubHeading>English &amp; Comprehension</SubjectSubHeading>
+          <SubjectParagraph>
+            As an English specialist, this is the heart of my 11+ tuition. I help students develop the close-reading and inference skills needed to tackle unseen comprehension passages with confidence, build a richer vocabulary, and answer in a way that reliably picks up marks. We work through fiction, non-fiction and poetry extracts so that nothing in the exam feels unfamiliar.
+          </SubjectParagraph>
+          <SubjectSubHeading>Creative &amp; Continuous Writing</SubjectSubHeading>
+          <SubjectParagraph>
+            Many schools assess a written task, and this is often where strong candidates distinguish themselves. I coach students in planning quickly under time pressure, structuring their ideas, and using ambitious vocabulary and varied sentence structures. We practise both creative and discursive tasks, with clear, encouraging feedback so students leave each session knowing exactly how to improve.
+          </SubjectParagraph>
+          <SubjectSubHeading>Verbal Reasoning (VR)</SubjectSubHeading>
+          <SubjectParagraph>
+            Verbal reasoning rewards familiarity and technique as much as ability. I take students through each question type systematically, teaching reliable methods and timing strategies, and using targeted practice to turn unfamiliar puzzles into quick, confident answers.
+          </SubjectParagraph>
+          <SubjectSubHeading>Non-Verbal Reasoning (NVR)</SubjectSubHeading>
+          <SubjectParagraph>
+            Non-verbal reasoning can be daunting at first, but improves rapidly with the right approach. I help students recognise the common patterns, sequences and rotations that appear in these papers, building both speed and accuracy through structured practice.
+          </SubjectParagraph>
+          <SubjectSubHeading>Mock Exams &amp; Interview Preparation</SubjectSubHeading>
+          <SubjectParagraph>
+            As exam day approaches, I run timed mock papers under realistic conditions so students grow used to the pace and pressure of the real thing, followed by detailed feedback. For schools that interview, I also offer mock interview practice, helping candidates think on their feet and present themselves warmly and confidently.
           </SubjectParagraph>
         </CollapsibleSubject>
 
@@ -208,7 +248,7 @@ function App() {
           </SubjectParagraph>
         </CollapsibleSubject>
 
-        <CollapsibleSubject {...subjects.mediaStudies}>
+        <CollapsibleSubject {...subjects.mediaStudies} showPreview>
           <SubjectParagraph>
             Media Studies examines the role of media in society, requiring students to analyze media texts, understand media industries, and explore audience responses. I help students develop critical thinking skills and understand the complex relationship between media and society.
          </SubjectParagraph>
@@ -218,25 +258,25 @@ function App() {
           </SubjectParagraph>
         </CollapsibleSubject>
 
-        <CollapsibleSubject {...subjects.religiousStudies}>
+        <CollapsibleSubject {...subjects.religiousStudies} showPreview>
           <SubjectParagraph>
             Religious Studies encourages students to explore religious beliefs, practices, and their impact on society. I help students develop critical thinking skills, understand different religious perspectives, and construct balanced arguments about complex ethical and philosophical issues.
           </SubjectParagraph>
         </CollapsibleSubject>
 
-        <CollapsibleSubject {...subjects.politics}>
+        <CollapsibleSubject {...subjects.politics} showPreview>
           <SubjectParagraph>
             Politics requires students to understand political systems, ideologies, and current affairs. I help students develop analytical skills, understand political concepts, and construct well-reasoned arguments about political issues.
           </SubjectParagraph>
         </CollapsibleSubject>
 
-        <CollapsibleSubject {...subjects.anthropology}>
+        <CollapsibleSubject {...subjects.anthropology} showPreview>
           <SubjectParagraph>
             Anthropology explores human societies and cultures, requiring students to understand different cultural perspectives and develop cross-cultural analytical skills. I help students understand anthropological concepts, research methods, and theoretical frameworks.
           </SubjectParagraph>
         </CollapsibleSubject>
 
-        <CollapsibleSubject {...subjects.psychology}>
+        <CollapsibleSubject {...subjects.psychology} showPreview>
           <SubjectParagraph>
             Psychology combines scientific methodology with the study of human behavior and mental processes. I help students understand psychological theories, research methods, and develop critical thinking skills for analyzing psychological research and arguments.
           </SubjectParagraph>
@@ -250,13 +290,13 @@ function App() {
           </SubjectParagraph>
         </CollapsibleSubject>
 
-        <CollapsibleSubject {...subjects.philosophy}>
+        <CollapsibleSubject {...subjects.philosophy} showPreview>
           <SubjectParagraph>
             Philosophy develops critical thinking and logical reasoning skills, requiring students to analyze complex arguments and construct well-reasoned responses. I help students understand philosophical concepts, develop logical thinking, and perfect their argumentative writing skills.
           </SubjectParagraph>
         </CollapsibleSubject>
 
-        <CollapsibleSubject {...subjects.internationalRelations}>
+        <CollapsibleSubject {...subjects.internationalRelations} showPreview>
           <SubjectParagraph>
             International Relations examines the relationships between states, international organizations, and global issues. I help students understand international political theory, current global affairs, and develop analytical skills for understanding complex international dynamics.
           </SubjectParagraph>
