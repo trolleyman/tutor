@@ -35,6 +35,11 @@ export const subjects: { [key: string]: Subject } = {
     name: 'English',
     icon: '📚',
   },
+  elevenPlus: {
+    id: 'eleven-plus',
+    name: '11+ Examinations',
+    icon: '📝',
+  },
   sociology: {
     id: 'sociology',
     name: 'Sociology',
