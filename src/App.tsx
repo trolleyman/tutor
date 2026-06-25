@@ -415,9 +415,19 @@ function CollapsibleSubject({ id, name, icon, showPreview = false, defaultOpen =
   const collapsedHeight = 96; // matches max-h-24 (6rem = 96px)
 
   React.useEffect(() => {
-    if (contentRef.current) {
-      setContentHeight(contentRef.current.scrollHeight);
+    const el = contentRef.current;
+    if (!el) return;
+    const update = () => setContentHeight(el.scrollHeight);
+    update();
+    // Keep the measured height in sync as the content reflows — e.g. when web
+    // fonts finish loading or the viewport resizes — so the open panel never
+    // clips its final lines.
+    const observer = new ResizeObserver(update);
+    observer.observe(el);
+    if (document.fonts?.ready) {
+      document.fonts.ready.then(update);
     }
+    return () => observer.disconnect();
   }, [children]);
 
   // For subjects without preview, just show all content
