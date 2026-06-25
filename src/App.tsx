@@ -415,9 +415,16 @@ function CollapsibleSubject({ id, name, icon, showPreview = false, defaultOpen =
   const collapsedHeight = 96; // matches max-h-24 (6rem = 96px)
 
   React.useEffect(() => {
-    if (contentRef.current) {
-      setContentHeight(contentRef.current.scrollHeight);
-    }
+    const el = contentRef.current;
+    if (!el) return;
+    const update = () => setContentHeight(el.scrollHeight);
+    update();
+    // Keep the measured height in sync as the content's true size changes
+    // (e.g. web fonts loading or responsive re-wrapping on resize), otherwise
+    // a stale, too-small max-height clips the bottom of an expanded card.
+    const observer = new ResizeObserver(update);
+    observer.observe(el);
+    return () => observer.disconnect();
   }, [children]);
 
   // For subjects without preview, just show all content
